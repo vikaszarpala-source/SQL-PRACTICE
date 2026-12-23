@@ -8,7 +8,7 @@ select * from employees;
 
 -- 02. specific columns and all rows 
 select employee_id, first_name from employees; 
-
+fffff
 -- 03. restrict the number rows to 10 : limit is used to restrict the rows 
 select * from employees limit 10; 
 
